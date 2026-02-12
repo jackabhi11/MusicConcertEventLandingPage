@@ -1,0 +1,359 @@
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden; /* removes horizontal scrollbar */
+    font-family: 'Cinzel', serif;
+}
+
+
+/* ================= NAV 1 ================= */
+
+#nav1 {
+    width: 100%;
+    min-height: 40px;
+    background-color: black;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+#nav1 ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+#nav1 ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+#nav1 ul li a:hover {
+    color: red;
+}
+
+
+/* ================= NAV 2 ================= */
+
+#nav2 {
+    width: 100%;
+    min-height: 70px;
+    background-color: rgb(249, 239, 241);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+#nav2 img {
+    width: 70px;
+    border-radius: 1rem;
+}
+
+#nav2 ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+#nav2 ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+}
+
+#nav2 ul li a:hover {
+    color: red;
+}
+
+#cc a {
+    border: 2px solid red;
+    color: red;
+    padding: 5px 10px;
+}
+
+
+/* ================= HEADER ================= */
+
+#header_div {
+    width: 100%;
+    min-height: 90vh;
+    background-image: url("https://www.nme.com/wp-content/uploads/2020/06/Festival-UK.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#header_div_inner {
+    width: 100%;
+    min-height: 90vh;
+    background-color: rgba(245, 215, 220, 0.7);
+    padding: 5rem 10%;
+}
+
+#header1 {
+    color: red;
+    font-weight: 500;
+    font-size: 2.5rem;
+}
+
+#header2 {
+    color: rgb(130, 52, 52);
+    font-size: 3rem;
+}
+
+#header_div_inner p {
+    font-size: 0.9rem;
+    border: 1px solid white;
+    width: 50%;
+    padding: 10px;
+}
+
+#header_div_inner span {
+    color: red;
+}
+
+
+/* ================= MAIN 1 ================= */
+
+#main_1 {
+    width: 100%;
+    padding: 60px 5%;
+    background-image: url('https://img.freepik.com/free-photo/old-black-background-grunge-texture-dark-wallpaper-blackboard-chalkboard-room-wall_1258-28313.jpg?w=360');
+    background-size: cover;
+    color: white;
+    text-align: center;
+}
+
+#hr {
+    width: 5rem;
+    border: 1px solid rgb(253, 5, 5);
+    margin: 1rem auto;
+}
+
+#program_details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+#program_details div {
+    width: 180px;
+    height: 200px;
+    background-color: rgb(67, 67, 67);
+    padding: 1rem;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+#program_details div h5 {
+    color: rgb(114, 248, 36);
+    font-weight: 800;
+    margin-top: 20px;
+}
+
+#program_details div p {
+    font-size: 0.8rem;
+    margin-top: 20px;
+}
+
+#program_details div:hover {
+    transform: scale(1.05);
+    opacity: 1;
+}
+
+#main_1 a {
+    color: white;
+}
+
+#main_1 a:hover {
+    color: rgb(114, 248, 36);
+}
+
+
+/* ================= FEATURE STARS (2 COLUMN) ================= */
+
+#main_2 {
+    width: 100%;
+    padding: 60px 15%;
+    background-color: rgb(206, 205, 205);
+}
+
+.head13{
+    text-align: center; 
+    font-weight: 900;
+}
+
+#starcast {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.info {
+    display: flex;
+    gap: 1rem;
+    transition: 0.3s ease;
+}
+
+.info:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.image_container {
+    width: 30%;
+    background-image: url("https://www.shutterstock.com/image-vector/3d-wood-frame-picture-design-600w-1496831408.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.image_container img {
+    width: 90%;
+    height: 90%;
+    margin: 5%;
+}
+
+.stardetails {
+    width: 65%;
+}
+
+.stardetails h4 {
+    color: red;
+}
+
+.short_details {
+    font-size: 0.8rem;
+    color: rgb(34, 89, 1);
+}
+
+.hr1 {
+    width: 30%;
+    border: 1px solid rgb(226, 161, 161);
+    margin: 5px 0;
+}
+
+.long_details {
+    font-size: 0.7rem;
+}
+
+
+/* ================= CONTACT ================= */
+
+#contact {
+    width: 100%;
+    background-image: linear-gradient(50deg, #2857a4 0%, #403066 74%);
+    padding: 60px 5%;
+    color: white;
+}
+
+#contact h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+#contact_booking {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+}
+
+#contact_booking div {
+    width: 350px;
+    text-align: center;
+}
+
+#contact_booking form label {
+    font-size: 1.2rem;
+}
+
+#contact_booking form input {
+    width: 100%;
+    height: 2.5rem;
+    border-radius: 2rem;
+    background-color: black;
+    color: white;
+    font-size: 1rem;
+    padding-left: 1rem;
+    margin-top: 0.5rem;
+}
+
+#contact_booking form button {
+    width: 100%;
+    height: 3rem;
+    margin-top: 1rem;
+    border-radius: 2rem;
+    background-color: grey;
+    color: rgb(34, 89, 1);
+    cursor: pointer;
+}
+
+#contact_booking div p {
+    font-size: 0.8rem;
+    margin-top: 1rem;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    #nav2 {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    #nav2 ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #header1 {
+        font-size: 2rem;
+    }
+
+    #header2 {
+        font-size: 2.2rem;
+    }
+
+    #header_div_inner p {
+        width: 100%;
+    }
+
+    #program_details {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #starcast {
+        grid-template-columns: 1fr; /* 1 column on mobile */
+    }
+
+    .info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .image_container,
+    .stardetails {
+        width: 100%;
+    }
+
+    #contact_booking {
+        flex-direction: column;
+        align-items: center;
+    }
+}
